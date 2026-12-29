@@ -1,46 +1,50 @@
 # Victor Neves
 
-Desenvolvedor full stack e estudante de Ciência da Computação na Cruzeiro do Sul.
+<sub>DESENVOLVIMENTO FULL STACK / SÃO PAULO, BRASIL</sub>
 
-Gosto de entender o que acontece por trás das interfaces: APIs, bancos de dados e a estrutura do código. Fora da programação, gosto de fotografia, música e de guardar ideias em cadernos. Acabei juntando um pouco de tudo no meu portfólio.
+Estudo Ciência da Computação na Cruzeiro do Sul e trabalho com desenvolvimento de software. Gosto principalmente de entender o que acontece por trás de uma aplicação, desde uma API até a organização do banco de dados.
 
-[Portfólio](https://portfolio-victor-neves.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/victor-neves-augusto/) · [Instagram](https://www.instagram.com/neves.sla/) · [E-mail](mailto:victornevesaugusto@gmail.com)
+Fora do código, gosto de fotografia, música, quadrinhos e de guardar ideias em cadernos. Meu portfólio acabou virando um espaço para juntar um pouco dessas coisas.
+
+[Portfólio](https://portfolio-victor-neves.netlify.app/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/victor-neves-augusto/) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/neves.sla/) &nbsp; / &nbsp; [E-mail](mailto:victornevesaugusto@gmail.com)
 
 ---
 
-## Projetos pessoais e acadêmicos
+## Na bancada
+
+Projetos que estou desenvolvendo ou revisitando.
+
+| Projeto | O que estou fazendo |
+| :--- | :--- |
+| **[Portfólio](https://portfolio-victor-neves.netlify.app/)** | Experimentando interfaces, animações e formas de apresentar meus trabalhos. <br> <sub>Nuxt · Vue · TypeScript · WebGL</sub> |
+| **[SOS Leitos](https://github.com/VictorAugusto01/ambul-ncia_atividade)** | Revisando um aplicativo acadêmico feito em equipe, que usa busca em largura (BFS) para simular a localização de leitos disponíveis. <br> <sub>Java · Android · SQLite</sub> |
+| **GLIS** | Retomando uma rede social de livros, com estante pessoal, catálogo da comunidade, avaliações e perfis. <br> <sub>JavaScript · Firebase</sub> |
+
+## Outros experimentos
 
 **Neural Doom Lab**  
-Experimento acadêmico que explora como uma rede neural pode controlar as decisões de um NPC em um jogo.  
-`Python` · `FastAPI` · `WebAssembly` · `MySQL`
-
-**[SOS Leitos](https://github.com/VictorAugusto01/ambul-ncia_atividade)**  
-Aplicativo Android desenvolvido em equipe na faculdade. Utiliza busca em largura (BFS) para simular a localização de leitos disponíveis em um grafo de bairros. Estou revisitando o projeto para melhorar o código e a interface.  
-`Java` · `Android` · `SQLite`
-
-**GLIS**  
-Uma rede social para quem gosta de livros, com estante pessoal, catálogo da comunidade, avaliações e perfis. Estou retomando a implementação original.  
-`JavaScript` · `Firebase`
-
-**[Portfólio](https://portfolio-victor-neves.netlify.app/)**  
-Meu espaço para reunir projetos, anotações e experimentos. Tem um pouco de desenvolvimento web, fotografia e música.  
-`Nuxt` · `Vue` · `TypeScript` · `WebGL`
+Trabalho acadêmico sobre o uso de redes neurais para controlar as decisões de um NPC em um jogo.  
+<sub>Python · FastAPI · WebAssembly · MySQL</sub>
 
 **[Dia das Mulheres](https://github.com/VictorAugusto01/dia-das-mulheres)**  
-Uma página interativa que fiz como projeto pessoal, usando HTML, CSS e JavaScript.
+Uma página interativa que desenvolvi como projeto pessoal.  
+<sub>HTML · CSS · JavaScript</sub>
 
-<sub>O Neural Doom Lab e o GLIS ainda não têm repositórios públicos vinculados a este perfil.</sub>
+<sub>Os repositórios do GLIS e Neural Doom Lab ainda não estão vinculados publicamente.</sub>
 
 ---
 
-## Ferramentas que uso
+## Minhas ferramentas
 
-| | |
-| :--- | :--- |
-| **Back-end** | PHP, Laravel, Python, FastAPI |
-| **Front-end** | JavaScript, TypeScript, Vue, Nuxt |
-| **Banco de dados** | MySQL, PostgreSQL, SQLite, Firebase |
-| **Ambiente e versionamento** | Docker, Git |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,python,mysql,docker&amp;theme=dark&amp;perline=8">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,python,mysql,docker&amp;theme=light&amp;perline=8">
+  <img width="320" alt="PHP, Laravel, JavaScript, TypeScript, Vue, Python, MySQL e Docker" src="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,python,mysql,docker&amp;theme=dark&amp;perline=8">
+</picture>
 
-Atualmente, estou dando mais atenção à arquitetura das aplicações e à refatoração de projetos antigos.
+- **Back-end:** PHP, Laravel, Python, FastAPI
+- **Front-end:** JavaScript, TypeScript, Vue, Nuxt
+- **Banco de dados:** MySQL, PostgreSQL, SQLite, Firebase
+- **Ambiente:** Docker, Git
 
+Ultimamente, tenho dado mais atenção à arquitetura de software e à refatoração de projetos antigos.
