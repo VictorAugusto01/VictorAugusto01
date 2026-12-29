@@ -36,11 +36,16 @@ Uma página interativa que desenvolvi como projeto pessoal.
 
 ## Minhas ferramentas
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,python,mysql,docker&amp;theme=dark&amp;perline=8">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,python,mysql,docker&amp;theme=light&amp;perline=8">
-  <img width="320" alt="PHP, Laravel, JavaScript, TypeScript, Vue, Python, MySQL e Docker" src="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,python,mysql,docker&amp;theme=dark&amp;perline=8">
-</picture>
+<p>
+  <img src="https://skillicons.dev/icons?i=php" width="36" height="36" alt="PHP">
+  <img src="https://skillicons.dev/icons?i=laravel" width="36" height="36" alt="Laravel">
+  <img src="https://skillicons.dev/icons?i=js" width="36" height="36" alt="JavaScript">
+  <img src="https://skillicons.dev/icons?i=ts" width="36" height="36" alt="TypeScript">
+  <img src="https://skillicons.dev/icons?i=vue" width="36" height="36" alt="Vue">
+  <img src="https://skillicons.dev/icons?i=python" width="36" height="36" alt="Python">
+  <img src="https://skillicons.dev/icons?i=mysql" width="36" height="36" alt="MySQL">
+  <img src="https://skillicons.dev/icons?i=docker" width="36" height="36" alt="Docker">
+</p>
 
 - **Back-end:** PHP, Laravel, Python, FastAPI
 - **Front-end:** JavaScript, TypeScript, Vue, Nuxt
